@@ -12,11 +12,11 @@ sentence-transformers==5.7.0
 rank-bm25==0.2.2
 transformers==5.10.0
 torch==2.5.1
-numpy==2.4.6
+numpy==2.5.5
 
 # --- ingestion / chunking ---
 pypdf==6.21.4
-PyYAML==6.0.3
+PyYAML==6.0.4
 
 # --- optional: token-count fallback used by chunking.py if the bge tokenizer
 #     can't be loaded (transformers -> tiktoken -> heuristic) ---
