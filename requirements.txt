@@ -15,7 +15,7 @@ torch==2.5.1
 numpy==2.4.6
 
 # --- ingestion / chunking ---
-pypdf==6.21.4
+pypdf==7.2.0
 PyYAML==6.0.3
 
 # --- optional: token-count fallback used by chunking.py if the bge tokenizer
